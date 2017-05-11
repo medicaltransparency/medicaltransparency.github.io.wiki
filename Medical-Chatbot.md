@@ -2,7 +2,7 @@
 
 **Motivation:** Emergency medical treatment is better when healthcare workers know your medical history
 
-* Questions the chatbot should ask:
+**Questions the chatbot should ask:**
 Past medical history:
 
 Past surgical history:
