@@ -11,12 +11,9 @@ Content:
 
 FAQs:
 
-Why am I waiting in the waiting room for so long?
-
-_Unfortunately, sometimes the ER can be very crowded, even if it doesn’t seem like it in the waiting room. We try to treat people as safely, quickly and efficiently as possible but sometimes there are emergencies that we have to attend to._
-
-Why do I keep moving rooms?
-
+Why am I waiting in the waiting room for so long?  
+_Unfortunately, sometimes the ER can be very crowded, even if it doesn’t seem like it in the waiting room. We try to treat people as safely, quickly and efficiently as possible but sometimes there are emergencies that we have to attend to._  
+Why do I keep moving rooms?  
 _Different parts of the hospital have different capabilities. These capabilities are related to the intensity of nursing care, various monitoring equipment and some rooms are used for special purposes (like isolating people with diseases that can be spread through the air)_
 
 Why was I told not to eat?
