@@ -1,3 +1,1 @@
-Use the wiki sites to maintain discussion
-
-Create a github account
+Use the wiki sites to maintain discussion - each project has its own wiki page
