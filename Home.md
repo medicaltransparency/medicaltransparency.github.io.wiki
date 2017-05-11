@@ -1,1 +1,1 @@
-Welcome to the medicaltransparency.github.io wiki!
+Use the wiki sites to maintain discussion
