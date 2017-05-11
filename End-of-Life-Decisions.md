@@ -22,6 +22,7 @@ Why should people make these decisions?
 Quiz page: [Needs expansion / research]  
 What are the options?  
 * No intubation, no resuscitation in any circumstance  
+* Only intubate
 * Do everything  
 
 Kim’s thoughts  
