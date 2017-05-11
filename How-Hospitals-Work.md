@@ -5,11 +5,11 @@
 * the number of people who come to see them
 * why it seems like people keep coming to ask them the same questions (and it seems like no one is talking to each other)
 
-Content: 
+**Content:** 
 * Animation 1: How people end up admitted in the hospital
 * Animation 2: Who are all these people coming to see me? And what do they do?
 
-FAQs:
+**FAQs:**
 
 Why am I waiting in the waiting room for so long?  
 _Unfortunately, sometimes the ER can be very crowded, even if it doesn’t seem like it in the waiting room. We try to treat people as safely, quickly and efficiently as possible but sometimes there are emergencies that we have to attend to._  
