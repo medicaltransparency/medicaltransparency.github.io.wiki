@@ -1,3 +1,7 @@
+Potential Blockers
+Will protected health information be collected or can we do without it?
+
+
 **Goal:** Create a chatbot that fills out an HPI that can be kept in a wallet for medical reference
 
 **Motivation:** Emergency medical treatment is better when healthcare workers know your medical history
