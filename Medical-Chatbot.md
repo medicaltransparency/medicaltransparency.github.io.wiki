@@ -1,4 +1,4 @@
-Potential Blockers
+**Potential Blockers**
 Will protected health information be collected or can we do without it?
 
 
